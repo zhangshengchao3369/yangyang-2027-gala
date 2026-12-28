@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e30">
+<title>喜气羊羊 · 2027 线上元旦晚会</title>
+<meta name="description" content="12 月 30 日 20:00，线上见！一起回顾这一年，看才艺、玩游戏、抽好礼。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext font-size='86' y='80'%3E🐑%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="host.js" defer></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18M8 14h1m3 0h1m3 0h.3M8 17.5h1m3 0h1"/></symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l3.5 2"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h12M3 10h9M3 15h5m8.5 2V8l5 1.8"/><ellipse cx="12.8" cy="17.5" rx="3.7" ry="2.8" transform="rotate(-20 12.8 17.5)"/></symbol>
+<symbol id="i-letter" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="M3 7l8 6a1.8 1.8 0 0 0 2 0l8-6"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M12 8v13m0-13c-7 0-8-5-4-5 2 0 4 5 4 5s2-5 4-5c4 0 3 5-4 5Z"/><rect x="2" y="8" width="20" height="4" rx="1"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5M3 15v5a1 1 0 0 0 1 1h5m6 0h5a1 1 0 0 0 1-1v-5"/></symbol>
+<symbol id="i-collapse" viewBox="0 0 24 24"><path d="M3 9h5a1 1 0 0 0 1-1V3m6 0v5a1 1 0 0 0 1 1h5M3 15h5a1 1 0 0 1 1 1v5m6 0v-5a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24"><path d="M3 5h6m4 0h8M3 12h12m4 0h2M3 19h3m4 0h11"/><circle cx="11" cy="5" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="8" cy="19" r="2"/></symbol>
+</svg>
+<header>
+ <div class="bar wrap">
+  <a href="#home" class="brand"><span class="asset a7"></span><b>2027</b>元旦晚会</a>
+  <nav id="links" aria-label="晚会导航"><a href="#home" class="active">首页</a><a href="#program">晚会流程</a><a href="#games">互动游戏</a><a href="#prizes">新年好礼</a></nav>
+  <div class="utilities">
+  <button id="full" title="全屏 (F)" aria-pressed="false" aria-label="全屏" aria-keyshortcuts="F"><svg><use href="#i-expand"/></svg><span>全屏</span></button></div>
+  <button class="menu" aria-label="切换导航菜单" aria-expanded="false" aria-controls="links"><svg><use href="#i-menu"/></svg></button>
+ </div>
+</header>
+<main aria-label="元旦晚会" aria-roledescription="幻灯片" tabindex="-1">
+<div class="page cover"><section id="home" class="hero" aria-label="喜气羊羊，2027 线上元旦晚会">
+ <div class="sky"></div><div class="glimmer" aria-hidden="true"></div>
+ <div class="wrap hero-inner">
+  <div class="hero-text">
+   <h1><img src="title.png" alt="喜气羊羊" fetchpriority="high"><span>2027 线上元旦晚会</span></h1>
+   <div class="date"><span><svg><use href="#i-cal"/></svg>12 月 30 日（周三）</span><i></i><span><svg><use href="#i-time"/></svg>20:00 – 21:30</span></div>
+   <div class="actions"><a href="#program" class="btn primary"><svg><use href="#i-list"/></svg>查看节目单</a><button class="btn outline" id="invite"><svg><use href="#i-letter"/></svg>晚会邀请函</button></div>
+  </div>
+ </div>
+</section>
+</div>
+<div class="page flow" inert>
+ <section id="program" class="wrap block">
+  <h2><i></i>晚会流程<i></i></h2>
+  <div id="timeline"></div>
+  <article id="detail" aria-live="polite"></article>
+ </section>
+</div>
+<div class="page flow" inert>
+ <section id="games" class="wrap block">
+  <h2><i></i>互动游戏<i></i></h2>
+  <p class="intro">21:04 开玩，跟着主持人的口令上麦。点开游戏，提前试一试。</p>
+  <div id="gamesList"></div>
+ </section>
+</div>
+<div class="page flow" inert>
+ <section id="prizes" class="wrap block">
+  <h2><i></i>新年好礼<i></i></h2>
+  <p class="intro">共 340 份礼物，每人限领一份。游戏剩余礼物并入最后一轮抽奖。</p>
+  <div class="gifts">
+   <div class="prizetabs" aria-label="按环节查看礼物"></div><div id="prizeitems" aria-live="polite"></div>
+  </div>
+  <p class="small note">343 位同学参加，最多 340 位获奖。收尾时从未获奖名单中抽取阳光普照奖。</p>
+ </section>
+</div>
+</main>
+<footer>
+ <div class="wrap">
+   <div id="position" role="status" aria-live="polite" aria-atomic="true"></div>
+   <div class="pages" role="group" aria-label="左右翻页">
+    <button id="prev" title="上一页（左方向键）" aria-keyshortcuts="ArrowLeft PageUp">上一页</button>
+    <div id="markers"></div>
+    <button id="nextPage" title="下一页（右方向键）" aria-keyshortcuts="ArrowRight PageDown">下一页</button>
+   </div>
+   <button class="btn outline" id="host" aria-label="主持人工具" title="主持人工具"><svg><use href="#i-tools"/></svg><span>主持人工具</span></button>
+ </div>
+</footer>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="modalScroll"><button id="close" aria-label="关闭"><svg><use href="#i-x"/></svg></button><div id="view"></div></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

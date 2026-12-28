@@ -506,3 +506,69 @@ footer .pages{display:flex;gap:20px;justify-content:center}
  .scene h2{font-size:1.6rem}
  .scene .scene-inner{padding:8px 0}
 }
+
+/* 三场团队游戏与奖项明细 */
+#gamesList{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1140px;margin-inline:auto}
+#gamesList .gameart{width:100%}
+#gamesList .caption .small span{display:inline}
+.page #prizes .prizetabs button{line-height:1.55}
+.page #prizes .prizetabs button span{display:block;font-weight:400;font-size:.91rem}
+#prizes .note{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.scene.play-page .lead{font-size:clamp(1.04rem,1.45vw,1.46rem)}
+.scene .current-act{overflow-wrap:anywhere}
+.mboard .correct{outline:3px solid var(--gold);background:#80653859}
+.play-page .game-prize{letter-spacing:.01em}
+.play-page .game-prize svg{flex:none}
+.team-switch{display:flex;justify-content:center;gap:5px}
+.team-switch button{border-radius:30px;padding:6px 14px;background:#ffffff0a;color:var(--muted)}
+.team-switch [aria-pressed=true]{background:#f8d18422;color:var(--gold)}
+.relay-total b{font-size:2.1em;color:var(--gold);font-variant-numeric:tabular-nums}
+.playpanel .gamezone .row:empty{display:none}
+#hosttabs{gap:4px 18px}
+#pane .slotgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+#pane .slotgrid label{font-size:.94rem}
+#pane .slotgrid input{margin-bottom:3px}
+#pane .hostpanel select{margin-bottom:16px}
+#pane .nameset{overflow-wrap:anywhere;color:#ffe5a0}
+#pane .roll{max-height:220px;overflow:auto}
+#pane .roll span{font-size:1.1rem}
+#pane .row .btn{font-size:.94rem}
+#view .scroll tbody tr:last-child{color:#ffe29d;font-weight:bold}
+#view .scroll tr:hover{background:#ffffff07}
+#prizes .gifts{min-height:0}
+@media(max-width:900px){
+ .prizetabs{gap:4px}
+ .scene .stage-btns{gap:10px}
+ .play-page .game-prize{font-size:.95rem}
+ #gamesList .caption{padding:14px 12px}
+ #gamesList .caption strong{font-size:1.05rem}
+}
+@media(max-width:680px){
+ #gamesList{grid-template-columns:1fr;max-width:460px;gap:14px}
+ #gamesList .game{display:flex;align-items:center}
+ #gamesList .gameart{width:40%;flex:none}
+ #gamesList .caption{flex:1}
+ #gamesList .caption .small{display:flex;gap:4px;flex-wrap:wrap}
+ #prizes .prizetabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+ #prizes .prizetabs button{grid-column:span 2;font-size:.86rem}
+ #prizes .prizetabs button:nth-child(n+4){grid-column:span 3}
+ #prizes .note{gap:6px}
+ #pane .slotgrid{grid-template-columns:1fr}
+ #pane .hostpanel{padding:12px}
+ #view .row{gap:10px}
+ #view .row .btn{padding-inline:14px}
+ .scene.play-page .lead{font-size:1rem}
+ .play-page .stage-btns .btn{padding-inline:14px}
+ .play-page .stage-btns,.play-page .game-prize{margin-top:13px}
+}
+@media(max-height:720px){
+ .play-page .playpanel .gameart{height:16vh}
+ .scene.play-page .copy{line-height:1.55}
+ .play-page .stage-btns,.play-page .game-prize{margin-top:14px}
+}
+#prizes .intro,#games .intro,#prizes .giftinfo .small{text-wrap:balance}
+@media(max-width:680px){
+ #prizes .intro span,#games .intro span{display:block}
+ #prizes .intro i,#games .intro i{display:none}
+ #prizes .giftinfo .small{line-height:1.9}
+}
